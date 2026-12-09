@@ -146,4 +146,4 @@ body[data-gw="post"] #gw-bg { opacity: .55; }
 }
 .gw-phase b { font-weight: 500; transition: color .3s; }
 .gw-phase b.on { color: var(--gold); font-weight: 600; }
-@media (max-width: 640px) { .gw-phase { display: none; } }
+@media (max-width: 900px) { .gw-phase { display: none; } }
