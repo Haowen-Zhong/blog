@@ -13,7 +13,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/style.css">
 </head>
-<body>
+<body data-gw="home">
+  <canvas id="gw-bg" aria-hidden="true"></canvas>
 
   <header class="nav">
     <div class="nav-inner">
@@ -43,9 +44,12 @@
     </ul>
   </main>
 
+  <p class="gw-phase" id="gw-phase" aria-hidden="true">BBH merger · <b data-p="inspiral">inspiral</b> → <b data-p="merger">merger</b> → <b data-p="ringdown">ringdown</b></p>
+
   <footer class="footer">
     <p>© <span id="year">2026</span> 钟浩文 Haowen Zhong · 一个宇宙漫步者的遐想</p>
   </footer>
+  <script src="./assets/js/gw.js" defer></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

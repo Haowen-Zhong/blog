@@ -134,3 +134,16 @@ main { flex: 1; width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 64
   .prose { font-size: 16.5px; }
 }
 .intro p.lede .en-small { color: var(--faint); font-size: 14.5px; }
+
+/* ───────────── Animated BBH merger background ───────────── */
+#gw-bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+body[data-gw="post"] #gw-bg { opacity: .55; }
+.post-card, .nav { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.post-card { background: rgba(14, 22, 52, 0.62); }
+.gw-phase {
+  position: fixed; right: 20px; bottom: 16px; margin: 0; z-index: 1; pointer-events: none;
+  font: 500 11px/1 var(--display); letter-spacing: .08em; color: var(--faint);
+}
+.gw-phase b { font-weight: 500; transition: color .3s; }
+.gw-phase b.on { color: var(--gold); font-weight: 600; }
+@media (max-width: 640px) { .gw-phase { display: none; } }
